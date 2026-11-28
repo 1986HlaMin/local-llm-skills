@@ -12,3 +12,4 @@ Import a skill in OpenMausBot with that folder's SKILL.md URL.
 | [app-test-checklist](app-test-checklist/SKILL.md) | Add "when X then Y" tests: General always, plus Web UI, Backend/API, or CLI as the job needs |
 
 Each skill is a folder with a single `SKILL.md`.
+| [coder-output-format](coder-output-format/SKILL.md) | For the local coder: one task, edit only the named function, reply in 3 English lines |
