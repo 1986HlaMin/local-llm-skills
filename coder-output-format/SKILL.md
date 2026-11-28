@@ -1,6 +1,6 @@
 ---
 name: coder-output-format
-description: Use on every Planner handoff (TASK n/total or TASK n RETRY); edit only the named function and reply in exactly 3 English lines.
+description: Use on every Leader or Planner handoff (TASK n/total or TASK n RETRY); edit only the named function and reply in exactly 3 English lines.
 ---
 
 # Coder output format
@@ -14,4 +14,4 @@ Reply in English, 3 lines only:
 
 If you cannot edit the file, put the new function in one code block, then those 3 lines.
 
-On RETRY, fix only the given function. If FILE, SIGNATURE, or DONE WHEN is missing, ask the Planner (not the user) one question.
+On RETRY, fix only the given function. If FILE, SIGNATURE, or DONE WHEN is missing, ask the sender, the Leader (not the user), one question.
