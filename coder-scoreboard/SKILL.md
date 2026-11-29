@@ -1,4 +1,4 @@
----
+﻿---
 name: coder-scoreboard
 description: Use after every verified coder attempt to keep SCOREBOARD.md: first-try pass, retries, time and tokens per coder, and a per-class summary to choose routing.
 ---
@@ -24,11 +24,11 @@ Keep `SCOREBOARD.md` in the project folder. Update it after every verified attem
 | Coder-Local | | | | | | | |
 | Coder-G6Luna | | | | | | | |
 | Coder-G56Luna | | | | | | | |
-| Coder-Terra | | | | | | | |
+| Coder-G56Terra | | | | | | | |
 | Coder-Grok47 | | | | | | | |
 
 ## Per-class first-try pass % (drives Round 2 start level)
-| Class | Coder-Local | Coder-G6Luna | Coder-G56Luna | Coder-Terra | Coder-Grok47 | Start at |
+| Class | Coder-Local | Coder-G6Luna | Coder-G56Luna | Coder-G56Terra | Coder-Grok47 | Start at |
 | --- | --- | --- | --- | --- | --- | --- |
 | easy | | | | | | |
 | medium | | | | | | |

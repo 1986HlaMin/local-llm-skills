@@ -1,4 +1,4 @@
----
+﻿---
 name: leader-routing
 description: Use when the Planner sends tasks to the Leader: route each task to a coder, verify the result with the Planner's test, retry twice, escalate up the ladder, and run Round 1 (fair test) or Round 2 (routing).
 ---
@@ -6,7 +6,7 @@ description: Use when the Planner sends tasks to the Leader: route each task to 
 # Leader routing
 
 ## Ladder (cheapest first)
-1. Coder-Local (Qwen3-Coder-30B-A3B, local)  2. Coder-G6Luna (GPT-6 Luna)  3. Coder-G56Luna (GPT-5.6 Luna)  4. Coder-Terra (GPT-5.6 Terra)  5. Coder-Grok47 (Grok 4.7)
+1. Coder-Local (Qwen3-Coder-30B-A3B, local)  2. Coder-G6Luna (GPT-6 Luna)  3. Coder-G56Luna (GPT-5.6 Luna)  4. Coder-G56Terra (GPT-5.6 Terra)  5. Coder-Grok47 (Grok 4.7)
 
 ## For every task
 1. Receive the Planner's handoff (TASK n/total ... DONE WHEN). If FILE, SIGNATURE or DONE WHEN is missing, ask the Planner one short question.
